@@ -1,0 +1,45 @@
+HTML
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Workshop</title>
+</head>
+<body bgcolor="lightblue">
+
+    <center>
+        <h1>WELCOME TO IT WORKSHOP</h1>
+        <h2>Information Technology Workshop 2026</h2>
+        <hr>
+
+        <h3>Learn | Explore | Create</h3>
+
+        <p>
+            Welcome to our IT Workshop!
+            This workshop helps students learn new
+            technologies and improve their technical skills.
+        </p>
+
+        <h2>Our Topics</h2>
+
+        <p>1. HTML and CSS</p>
+        <p>2. Web Development</p>
+        <p>3. Python Programming</p>
+        <p>4. Artificial Intelligence</p>
+
+        <h2>Workshop Details</h2>
+
+        <p>Date: 10 December 2026</p>
+        <p>Venue: College Computer Lab</p>
+
+        <h2>Register Now</h2>
+
+        <a href="login.html">Login Here</a>
+
+        <hr>
+        <p>Thank You for Visiting!</p>
+        <p>© 2026 IT Workshop</p>
+    </center>
+
+</body>
+</html>
