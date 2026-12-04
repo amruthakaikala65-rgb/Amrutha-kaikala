@@ -1,0 +1,145 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You | IT Workshop</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #071b33, #0877b9);
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            max-width: 650px;
+            width: 100%;
+            padding: 50px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+        }
+
+        .check {
+            width: 90px;
+            height: 90px;
+            background: #e0f8eb;
+            color: #16a05d;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 50px;
+            margin: 0 auto 25px;
+        }
+
+        h1 {
+            color: #0877b9;
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #172c46;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #555;
+            font-size: 17px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .quote {
+            color: #0877b9;
+            font-weight: bold;
+            font-style: italic;
+        }
+
+        .home-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 14px 30px;
+            background: #0877b9;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .home-btn:hover {
+            background: #064d7a;
+            transform: translateY(-3px);
+        }
+
+        footer {
+            margin-top: 35px;
+            color: #888;
+            font-size: 13px;
+        }
+
+        @media(max-width: 480px) {
+            h1 {
+                font-size: 30px;
+            }
+            .container {
+                padding: 35px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="check">✓</div>
+
+        <h1>THANK YOU!</h1>
+
+        <h2>IT WORKSHOP</h2>
+
+        <p>
+            Thank you for visiting our IT Workshop website!
+            We sincerely appreciate your time, interest
+            and participation.
+        </p>
+
+        <p>
+            We hope you gained valuable knowledge,
+            improved your technical skills and discovered
+            new opportunities in the world of technology.
+        </p>
+
+        <p class="quote">
+            "Learn Today, Lead Tomorrow!"
+        </p>
+
+        <a href="index.html" class="home-btn">
+            Back to Home
+        </a>
+
+        <footer>
+            © 2026 IT Workshop | All Rights Reserved
+        </footer>
+
+    </div>
+
+</body>
+</html>
