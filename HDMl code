@@ -1,0 +1,33 @@
+HTML
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Workshop Home Page</title>
+</head>
+<body>
+
+    <h1>Welcome to IT Workshop</h1>
+    <hr>
+
+    <h2>Home</h2>
+    <p>Welcome to our Information Technology Workshop.</p>
+
+    <h2>About Workshop</h2>
+    <p>This workshop helps students learn computer skills and new technologies.</p>
+
+    <h2>Courses</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Java</li>
+        <li>Python</li>
+    </ul>
+
+    <h2>Contact Us</h2>
+    <p>Email: itworkshop@gmail.com</p>
+
+    <button>Register Now</button>
+
+</body>
+</html>
