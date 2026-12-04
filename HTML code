@@ -1,0 +1,40 @@
+HTML
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Workshop</title>
+</head>
+<body>
+
+    <h1>IT WORKSHOP 2026</h1>
+
+    <h2>Welcome to Information Technology Workshop</h2>
+
+    <p>Learn new technologies and improve your computer skills.</p>
+
+    <hr>
+
+    <h2>About Us</h2>
+    <p>Our workshop provides basic knowledge about computer technology.</p>
+
+    <h2>Our Courses</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Java</li>
+        <li>Python</li>
+    </ul>
+
+    <h2>Contact Details</h2>
+    <p>Email: itworkshop@gmail.com</p>
+
+    <h2>Register Here</h2>
+    <form>
+        Name: <input type="text"><br><br>
+        Email: <input type="email"><br><br>
+        <input type="submit" value="Register">
+    </form>
+
+</body>
+</html>
